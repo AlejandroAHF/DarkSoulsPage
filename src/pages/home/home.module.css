@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Creepster&family=Montserrat:wght@300;500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.home {
+  position: relative;
+  min-height: 100vh; /* para probar scroll */
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+/* FONDO FIJO */
+.bgLayer {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  z-index: 0;
+}
+
+/* CONTENEDOR NIEBLA */
+.fogWrapper {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* CAPAS DE NIEBLA */
+.fogLayer {
+  position: absolute;
+  width: 200%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: url("./../../assets/neblina3.png") repeat-x;
+  opacity: 0.15;
+  animation: fogMove 90s linear infinite;
+}
+
+/* SEGUNDA CAPA DESFASADA */
+.fogLayer2 {
+  left: 100%;
+  opacity: 0.25;
+  animation-duration: 150s;
+}
+
+@keyframes fogMove {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}

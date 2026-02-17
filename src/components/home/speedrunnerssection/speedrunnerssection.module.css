@@ -1,0 +1,87 @@
+.speedrunNeon {
+  padding: 5%;
+  color: #fff;
+  text-align: center;
+}
+
+.speedrunTitle {
+  font-family: "Creepster", cursive;
+  font-size: 3rem;
+  color: white;
+  text-shadow: 0 0 20px black;
+  margin-bottom: 50px;
+}
+
+.neonStack {
+  max-width: 700px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.neonCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 25px;
+  background: black;
+  border: 1px solid #fff;
+  box-shadow: 0 0 15px grey;
+  transition: 0.3s;
+}
+
+.neonCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px black, 0 0 60px gray;
+}
+
+.neonRank {
+  color: black;
+  font-weight: bold;
+  text-shadow: 0px 0px 3px whitesmoke;
+}
+
+.neonInfo h3 {
+  margin: 0;
+  color: #fff;
+}
+
+.neonInfo p {
+  margin: 0;
+  color: #aaa;
+  font-size: 0.85rem;
+}
+
+.neonTime {
+  color: lightslategray;
+  font-family: monospace;
+  font-size: 1.1rem;
+}
+
+button {
+  margin-top: 5%;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #ffffff80;
+  text-shadow: none;
+  background: transparent;
+  cursor: pointer;
+  box-shadow: transparent;
+  border: 1px solid #ffffff80;
+  transition: 0.5s ease;
+  user-select: none;
+}
+
+#btn:hover,
+:focus {
+  color: white;
+  background: gray;
+  border: 1px solid gray;
+  text-shadow: 0 0 5px gray, 0 0 10px gray, 0 0 20px gray;
+  box-shadow: 0 0 5px gray, 0 0 20px gray, 0 0 50px gray,
+    0 0 100px gray;
+}
